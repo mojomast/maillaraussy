@@ -1,0 +1,14 @@
+.{
+    .name = .maillara,
+    .version = "0.1.0",
+    .fingerprint = 0x6f6d4a9a1d5914e4,
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "tests",
+        "README.md",
+    },
+}

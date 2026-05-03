@@ -1,0 +1,16 @@
+zig-out/
+.zig-cache/
+zig-cache/
+.build/
+build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+.built
+.failed
+.DS_Store
